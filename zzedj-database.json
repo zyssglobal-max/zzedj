@@ -1,7 +1,7 @@
 {
   "zzedj_db": true,
   "version": 2,
-  "savedAt": "2026-12-03T20:25:29.944Z",
+  "savedAt": "2026-12-12T16:49:21.623Z",
   "appVersion": "zzedj v2.0.0.0",
   "config": {
     "brakeDuration": 0.9,
@@ -1381,6 +1381,90 @@
     "Ana Mena x Lola Indigo - pa ti toa (720P HD).mp3": [
       0.784247,
       10.508911,
+      null,
+      null
+    ],
+    "BEBESHITO - EL COMBOY EP 1 - Astuta.mp3": [
+      1.784363,
+      null,
+      null,
+      null
+    ],
+    "BEBESHITO x EL DANY MG - EL COMBOY EP 1 - Rico y Suave.mp3": [
+      1.327339,
+      8.861986,
+      null,
+      null
+    ],
+    "Chucho Flash x Osmani Garcia - LA MAS CHINGONA.mp3": [
+      0,
+      null,
+      null,
+      null
+    ],
+    "Chucho Flash x Yordy Forever - Tu Palo Me Friso.mp3": [
+      0,
+      8.536732,
+      9.242984,
+      null
+    ],
+    "DAWIL - TBT.mp3": [
+      0,
+      null,
+      null,
+      null
+    ],
+    "Demasiado Loca - El Kamel x Jacob Forever x The Yabo x White CC.mp3": [
+      0.197207,
+      null,
+      null,
+      null
+    ],
+    "DJ HONDA x JA RULAY - SE FUE LA LUZ.mp3": [
+      0.597818,
+      13.200432,
+      null,
+      null
+    ],
+    "El Micha - Me Toca Vacilar (Video Oficial).mp3": [
+      0.286277,
+      8.707639,
+      null,
+      null
+    ],
+    "El Micha x Jorge Jr. Los 4 - Los Bonches.mp3": [
+      0,
+      null,
+      null,
+      null
+    ],
+    "SazOn - Dany Ome y Kevincito El 13 ft. zurdomcoficial.mp3": [
+      1.458123,
+      null,
+      null,
+      null
+    ],
+    "Ozuna x De La Rose - Malas Ideas.mp3": [
+      0,
+      11.165342,
+      null,
+      null
+    ],
+    "Jamaican (Bam Bam) by HUGEL - SOLTO (FR) META AI.mp3": [
+      0.187274,
+      null,
+      null,
+      null
+    ],
+    "PA TI TOA - Ana Mena ft. Lola indigo AFRO HOUSE 2026.mp3": [
+      0.199757,
+      null,
+      null,
+      null
+    ],
+    "YAPAQUE - Farruko x Greeicy x Steve Aoki - AFRO HOUSE 2026.mp3": [
+      1.131658,
+      null,
       null,
       null
     ]
@@ -14040,6 +14124,146 @@
       "bpm": 113,
       "key": "3B",
       "dur": 183.66097916666666
+    },
+    "Chucho Flash x Osmani Garcia - LA MAS CHINGONA.mp3": {
+      "bpm": 110,
+      "key": "2B",
+      "dur": 196.33297916666666
+    },
+    "Demasiado Loca - El Kamel x Jacob Forever x The Yabo x White CC.mp3": {
+      "bpm": 116,
+      "key": "3A",
+      "dur": 185.94097916666666
+    },
+    "BEBESHITO x EL DANY MG - EL COMBOY EP 1 - Rico y Suave.mp3": {
+      "bpm": 112,
+      "key": "3B",
+      "dur": 171.39697916666665
+    },
+    "DJ HONDA x JA RULAY - SE FUE LA LUZ.mp3": {
+      "bpm": 95,
+      "key": "2B",
+      "dur": 182.84497916666666
+    },
+    "DAWIL - TBT.mp3": {
+      "bpm": 108,
+      "key": "2B",
+      "dur": 180.30097916666668
+    },
+    "BEBESHITO - EL COMBOY EP 1 - Astuta.mp3": {
+      "bpm": 114,
+      "key": "12A",
+      "dur": 201.01297916666667
+    },
+    "El Micha x Jorge Jr. Los 4 - Los Bonches.mp3": {
+      "bpm": 112,
+      "key": "2B",
+      "dur": 184.28497916666666
+    },
+    "SazOn - Dany Ome y Kevincito El 13 ft. zurdomcoficial.mp3": {
+      "bpm": 114,
+      "key": "5B",
+      "dur": 201.13297916666667
+    },
+    "Chucho Flash x Yordy Forever - Tu Palo Me Friso.mp3": {
+      "bpm": 112,
+      "key": "12A",
+      "dur": 141.08497916666667
+    },
+    "Ozuna x De La Rose - Malas Ideas.mp3": {
+      "bpm": 86,
+      "key": "2A",
+      "dur": 218.19697916666667
+    },
+    "Jamaican (Bam Bam) by HUGEL - SOLTO (FR) META AI.mp3": {
+      "bpm": 122,
+      "key": "3A",
+      "dur": 168.78097916666667
+    },
+    "Jacob Forever x El Chulo x Yeyito DK - Yo La Vivo y Punto.mp3": {
+      "bpm": 110,
+      "key": "2B",
+      "dur": 164.91697916666666
+    },
+    "Lenier x Rey Tony x Helhabusador - Se Hizo.mp3": {
+      "bpm": 113,
+      "key": "12B",
+      "dur": 204.22897916666668
+    },
+    "UN CHARLA x EL YONKI x DISPARA GATILLO - lacarpinteria.mp3": {
+      "bpm": 110,
+      "key": "2B",
+      "dur": 148.02097916666668
+    },
+    "Tu Verdadera Persona - William El Magnifico ft. El Kamel.mp3": {
+      "bpm": 110,
+      "key": "2B",
+      "dur": 150.94897916666667
+    },
+    "YA ICE DILAN x JIPMUSIC GLOBAL - PANCHA EP 2 - BIRI BIRI BOM.mp3": {
+      "bpm": 98,
+      "key": "1B",
+      "dur": 203.48497916666668
+    },
+    "Los Dele x El Veneno - BACHATA.mp3": {
+      "bpm": 115,
+      "key": "2B",
+      "dur": 127.76497916666666
+    },
+    "Las Santas Horas - Eix x Dale Pututi x Nesty.mp3": {
+      "bpm": 79.5,
+      "key": "3A",
+      "dur": 184.06897916666668
+    },
+    "Wow Popy x Nengo Flow x Farruko x Tito El Bambino - Durazelle.mp3": {
+      "bpm": 100,
+      "key": "3B",
+      "dur": 227.12497916666666
+    },
+    "Ja Rulay x Dave Produce - EstAn bien pero no como nosotros.mp3": {
+      "bpm": 104,
+      "key": "2B",
+      "dur": 193.37247916666666
+    },
+    "YA ICE DILAN x UN TITICO x JIPMUSIC GLOBAL - PANCHA EP 2 - UN TOQUE REMIX.mp3": {
+      "bpm": 114,
+      "key": "3B",
+      "dur": 226.64497916666667
+    },
+    "YAPAQUE - Farruko x Greeicy x Steve Aoki - AFRO HOUSE 2026.mp3": {
+      "bpm": 134,
+      "key": "2B",
+      "dur": 253.69297916666667
+    },
+    "PA TI TOA - Ana Mena ft. Lola indigo AFRO HOUSE 2026.mp3": {
+      "bpm": 128,
+      "key": "2B",
+      "dur": 260.9409791666667
+    },
+    "LET ME BE - BEST AFRO HOUSE VIBE 2026 (remix).mp3": {
+      "bpm": 113,
+      "key": "2B",
+      "dur": 206.67697916666665
+    },
+    "QueDATE - Quevedo BZRP HARD REMIX KARBO.mp3": {
+      "bpm": 93,
+      "key": "2B",
+      "dur": 279.9249791666667
+    },
+    "Dany Ome, Kevincito El 13, Lunay - Enférmame.mp3": {
+      "bpm": 114,
+      "key": "3B",
+      "dur": 190.68225
+    },
+    "Kapo x Don Omar - MI GUAPA.mp3": {
+      "bpm": 105,
+      "key": "3B",
+      "dur": 196.30897916666666
+    },
+    "Kapo x Don Omar - MI LOBA.mp3": {
+      "bpm": 106.5,
+      "key": "2B",
+      "dur": 184.95697916666666
     }
   }
 }
